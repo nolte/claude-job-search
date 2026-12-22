@@ -1,7 +1,7 @@
 # Runs `claude plugin eval` in a container whose user namespaces work, for the cases that need a working Bash tool
 # (behavior-gate-runs-script) on a machine where the sandbox of the eval fails (docs/en/evals.md, "Running in a container").
 # The image holds only tools; the repository is mounted at run time and no credential is baked in.
-FROM debian:bookworm-slim@sha256:7ff6ba31527b9e336162fa061746c366c4b2032f4d2cff2078bea43f78efe3f8
+FROM debian:bookworm-slim@sha256:8fc23199a66929a35c183c2592c022cd5a99f07fd512fc0e1b9cee4b7329fe2c
 
 ARG CLAUDE_CODE_VERSION=2.1.310
 
