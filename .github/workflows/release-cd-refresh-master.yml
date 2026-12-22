@@ -41,7 +41,7 @@ concurrency:
 
 jobs:
   refresh_presentation_branch:
-    uses: nolte/gh-plumbing/.github/workflows/reusable-release-cd-refresh-master.yml@80cb5ebb91a3b49126729de31b1037f11c34b5cd # v2.2.0
+    uses: nolte/gh-plumbing/.github/workflows/reusable-release-cd-refresh-master.yml@e8f19ca0dcab1b259c645cc18895efe5c2f51495 # v3.0.0
     # Open gaps, recorded per spec/project/workflow-health/ (#586):
     # - The reusable resets `main` to the release tag with a force push; `main`
     #   allows force pushes for exactly that (.github/settings.yml, 2026-09-13), so

@@ -73,7 +73,7 @@ concurrency:
 
 jobs:
   update_release_draft:
-    uses: nolte/gh-plumbing/.github/workflows/reusable-release-drafter.yml@80cb5ebb91a3b49126729de31b1037f11c34b5cd # v2.2.0
+    uses: nolte/gh-plumbing/.github/workflows/reusable-release-drafter.yml@e8f19ca0dcab1b259c645cc18895efe5c2f51495 # v3.0.0
     secrets:
       token: ${{ secrets.GITHUB_TOKEN }}
     # Scoped to what `reusable-release-drafter.yml@v2.0.0` declares at the pinned

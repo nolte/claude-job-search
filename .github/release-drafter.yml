@@ -5,4 +5,4 @@
 # docs/release-audiences.md, which carries the category <-> audience
 # traceability table. Add a local override here only to deviate from the
 # portfolio category set, and reconcile docs/release-audiences.md when you do.
-_extends: nolte/gh-plumbing:.github/commons-release-drafter.yml
+_extends: nolte/gh-plumbing:.github/commons-release-drafter-v8.yml
