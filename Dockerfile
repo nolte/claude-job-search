@@ -1,7 +1,7 @@
 # LaTeX PDF export for the Bewerbung skills (job-application-export, --format pdf and tex).
 # Build-time hardening per spec/project/dockerfile-best-practices/: base pinned by tag and digest,
 # numeric non-root USER, no secrets, OCI core labels on the final stage.
-FROM debian:bookworm-slim@sha256:7ff6ba31527b9e336162fa061746c366c4b2032f4d2cff2078bea43f78efe3f8
+FROM debian:bookworm-slim@sha256:8fc23199a66929a35c183c2592c022cd5a99f07fd512fc0e1b9cee4b7329fe2c
 
 ARG VERSION=0.1.0
 ARG REVISION=unknown
